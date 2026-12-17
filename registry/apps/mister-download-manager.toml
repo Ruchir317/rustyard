@@ -4,3 +4,8 @@ icon = "https://raw.githubusercontent.com/anefzaoui/misterdownloadmanager/main/d
 category = "productivity"
 alternatives_to = ["idm"]
 gui = true
+
+[install.windows]
+type = "exe"
+asset_pattern = "MisterDownloadManager-*-setup.exe"
+arches = ["x86_64"]
