@@ -1,0 +1,5 @@
+name = "Mister Download Manager"
+repository = "https://github.com/anefzaoui/misterdownloadmanager"
+category = "productivity"
+alternatives_to = ["idm"]
+gui = true
