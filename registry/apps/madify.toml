@@ -10,5 +10,5 @@ keywords = ["adblock", "chromium", "privacy"]
 # Update the URL and SHA-256 together for each release.
 [install.windows]
 type = "exe"
-url = "https://github.com/madriztra/Madify/releases/download/v1.1.2/Madify-Setup.exe"
-sha256 = "28a51c4e2df42cc37cd47679887cf0626a10fbac3599949d4aba03fb6db35f49"
+url = "https://github.com/madriztra/Madify/releases/download/v1.2.3/Madify-Setup.exe"
+sha256 = "280b14387c9566b81b6a938b583ca5c6b5afd462b01bb5bece475a720e9e710f"
